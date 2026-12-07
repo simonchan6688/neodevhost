@@ -6,9 +6,9 @@
 #
 # Project home page: https://github.com/neodevpro/neodevhost
 #
-# Last update: 2026-12-06
+# Last update: 2026-12-07
 #
-# Number of domains: 100911
+# Number of domains: 100909
 #
 #=====================================
 0.0.0.0  0.myikas.com
@@ -614,6 +614,7 @@
 0.0.0.0  1x3x.com
 0.0.0.0  1x6arks9.xyz
 0.0.0.0  1y69gy2mdzaltz1.icu
+0.0.0.0  1yes.com
 0.0.0.0  1ytao.com
 0.0.0.0  2-05.com
 0.0.0.0  2.1010pic.com
@@ -749,7 +750,6 @@
 0.0.0.0  24log.de
 0.0.0.0  24log.es
 0.0.0.0  24log.it
-0.0.0.0  24log.ru
 0.0.0.0  24newstech.com
 0.0.0.0  24nf8sxd9p.com
 0.0.0.0  24s1b0et1.de
@@ -1365,7 +1365,6 @@
 0.0.0.0  51taifu.com
 0.0.0.0  51vipedu.com
 0.0.0.0  51y5.net
-0.0.0.0  51yes.com
 0.0.0.0  51ympuu7y.com
 0.0.0.0  51zrtx.com
 0.0.0.0  521c61e9f6.com
@@ -6947,7 +6946,6 @@
 0.0.0.0  active-trk7.com
 0.0.0.0  active.baofeng.com
 0.0.0.0  active.sangfor.com
-0.0.0.0  active.tc.skysrt.com
 0.0.0.0  active24stats.nl
 0.0.0.0  activeconversion.com
 0.0.0.0  activedancer.com

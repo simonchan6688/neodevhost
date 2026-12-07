@@ -6,9 +6,9 @@
 #
 # Project home page: https://github.com/neodevpro/neodevhost
 #
-# Last update: 2026-12-06
+# Last update: 2026-12-07
 #
-# Number of domains: 100911
+# Number of domains: 100909
 #
 #=====================================
 payload:
@@ -615,6 +615,7 @@ payload:
   - '1x3x.com'
   - '1x6arks9.xyz'
   - '1y69gy2mdzaltz1.icu'
+  - '1yes.com'
   - '1ytao.com'
   - '2-05.com'
   - '2.1010pic.com'
@@ -750,7 +751,6 @@ payload:
   - '24log.de'
   - '24log.es'
   - '24log.it'
-  - '24log.ru'
   - '24newstech.com'
   - '24nf8sxd9p.com'
   - '24s1b0et1.de'
@@ -1366,7 +1366,6 @@ payload:
   - '51taifu.com'
   - '51vipedu.com'
   - '51y5.net'
-  - '51yes.com'
   - '51ympuu7y.com'
   - '51zrtx.com'
   - '521c61e9f6.com'
@@ -6948,7 +6947,6 @@ payload:
   - 'active-trk7.com'
   - 'active.baofeng.com'
   - 'active.sangfor.com'
-  - 'active.tc.skysrt.com'
   - 'active24stats.nl'
   - 'activeconversion.com'
   - 'activedancer.com'
