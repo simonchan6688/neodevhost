@@ -6,9 +6,9 @@
 #
 # Project home page: https://github.com/neodevpro/neodevhost
 #
-# Last update: 2026-12-09
+# Last update: 2026-12-11
 #
-# Number of domains: 102162
+# Number of domains: 102164
 #
 #=====================================
 0.0.0.0  0.myikas.com
@@ -615,6 +615,7 @@
 0.0.0.0  1pel.com
 0.0.0.0  1phnr4w78.com
 0.0.0.0  1phyxws373.com
+0.0.0.0  1plusx.com
 0.0.0.0  1pop.online
 0.0.0.0  1pqfa71mc.de
 0.0.0.0  1ps6e7sort397gy9.edge46.testandtarget.omniture.com
@@ -2590,6 +2591,7 @@
 0.0.0.0  a.jyeoo.com
 0.0.0.0  a.koodomobile.com
 0.0.0.0  a.koudai.com
+0.0.0.0  a.lenovo.com
 0.0.0.0  a.lifehacker.ru
 0.0.0.0  a.linkz.ai
 0.0.0.0  a.lls.org
@@ -8651,6 +8653,7 @@
 0.0.0.0  ads.uc.cn
 0.0.0.0  ads.union.jd.com
 0.0.0.0  ads.unister-gmbh.de
+0.0.0.0  ads.unity3d.com
 0.0.0.0  ads.unitychina.cn
 0.0.0.0  ads.v3mh.com
 0.0.0.0  ads.vamaker.com
@@ -10574,6 +10577,7 @@
 0.0.0.0  amo.myoyster.mx
 0.0.0.0  amoad.com
 0.0.0.0  amobee.com
+0.0.0.0  amoeba.web.roku.com
 0.0.0.0  amohrhrfessht.site
 0.0.0.0  amon1.net
 0.0.0.0  amongstmask.com
@@ -11345,6 +11349,7 @@
 0.0.0.0  analytics.winter.ink
 0.0.0.0  analytics.witglobal.net
 0.0.0.0  analytics.woozooo.com
+0.0.0.0  analytics.x.com
 0.0.0.0  analytics.xgimi.com
 0.0.0.0  analytics.xiloc.net
 0.0.0.0  analytics.xoomenergy.com
@@ -14562,7 +14567,6 @@
 0.0.0.0  b.whee.ly
 0.0.0.0  b.workhere.com
 0.0.0.0  b.xlineker.com
-0.0.0.0  b.your.rewardsemail.dominos.ca
 0.0.0.0  b.ysh.io
 0.0.0.0  b.zedge.me
 0.0.0.0  b0.yahoo.co.jp
@@ -24853,6 +24857,7 @@
 0.0.0.0  dahexs.net
 0.0.0.0  dahhegnmbrdgv.site
 0.0.0.0  dahracppb.com
+0.0.0.0  dai.google.com
 0.0.0.0  dai.shuzilm.cn
 0.0.0.0  daifez.thebay.com
 0.0.0.0  daily-datehere.com
@@ -25475,7 +25480,6 @@
 0.0.0.0  data.your.hesta.com.au
 0.0.0.0  data.your.hestaformercy.com.au
 0.0.0.0  data0.bell.ca
-0.0.0.0  data0.sympatico.ca
 0.0.0.0  data0.virginmobile.ca
 0.0.0.0  data1.bell.ca
 0.0.0.0  data1.sparkasse.at
@@ -27096,7 +27100,6 @@
 0.0.0.0  discernjournal.com
 0.0.0.0  dischargepermit.com
 0.0.0.0  disciplecuriouslydigging.com
-0.0.0.0  disciplinaryconstitute.com
 0.0.0.0  disciplinarytreasurertyran.com
 0.0.0.0  disciplineebony.com
 0.0.0.0  discjockeys.net
@@ -31980,6 +31983,7 @@
 0.0.0.0  eu.business.samsung.com
 0.0.0.0  eu.cignaglobalhealth.com
 0.0.0.0  eu.gldn.io
+0.0.0.0  eu.i.posthog.com
 0.0.0.0  eu.ironmountain.com
 0.0.0.0  eu.sharpmarketing.eu
 0.0.0.0  eu.viatrisconnect.com
@@ -38097,7 +38101,6 @@
 0.0.0.0  gridbelow.com
 0.0.0.0  gridder.co
 0.0.0.0  gridiogrid.com
-0.0.0.0  gridoffers.com
 0.0.0.0  gridrelay27.co
 0.0.0.0  gridsum-vd.cntv.cn
 0.0.0.0  gridsum.com
@@ -41548,7 +41551,6 @@
 0.0.0.0  ifvrcwxxbmvoo.website
 0.0.0.0  ifxijbhztrtvp.site
 0.0.0.0  ifxnyp.troquer.com.mx
-0.0.0.0  ifyane.balaan.co.kr
 0.0.0.0  ifyltudcapmti.online
 0.0.0.0  ig.ig.com
 0.0.0.0  ig.igmarkets.com
@@ -51432,7 +51434,6 @@
 0.0.0.0  lt.bloggerads.net
 0.0.0.0  lt51ysm6y7.com
 0.0.0.0  ltackvyticqaq.online
-0.0.0.0  ltahudax.in
 0.0.0.0  ltam2.secureforms.mcafee.com
 0.0.0.0  ltarebldw.com
 0.0.0.0  ltbhrzlkgbscn.website
@@ -52935,7 +52936,6 @@
 0.0.0.0  marketing.carmichael-hill.com
 0.0.0.0  marketing.carolina.com
 0.0.0.0  marketing.castrum.uk
-0.0.0.0  marketing.catamarans.com
 0.0.0.0  marketing.cbancnetwork.com
 0.0.0.0  marketing.ccbtechnology.com
 0.0.0.0  marketing.celayix.com
@@ -55907,7 +55907,6 @@
 0.0.0.0  metrics.mtcgame.com
 0.0.0.0  metrics.mycareforward.com
 0.0.0.0  metrics.myclubwyndham.com
-0.0.0.0  metrics.mydish.com
 0.0.0.0  metrics.myprime.com
 0.0.0.0  metrics.myspringfield.com
 0.0.0.0  metrics.mytributes.com.au
@@ -59529,6 +59528,7 @@
 0.0.0.0  ngfduleliqwww.space
 0.0.0.0  ngfgohinubvbw.online
 0.0.0.0  ngfhkglghgdjliwgh.online
+0.0.0.0  ngfts.lge.com
 0.0.0.0  ngghll.me.co.kr
 0.0.0.0  nghnbogvkojlk.space
 0.0.0.0  ngicwqnazmecv.online
@@ -64911,6 +64911,7 @@
 0.0.0.0  pixel.profound.click
 0.0.0.0  pixel.propublica.org
 0.0.0.0  pixel.pub.lilyai.net
+0.0.0.0  pixel.redditmedia.com
 0.0.0.0  pixel.redgifs.com
 0.0.0.0  pixel.roymorgan.com
 0.0.0.0  pixel.rubiconproject.com
@@ -70176,7 +70177,6 @@
 0.0.0.0  reticencedecay.com
 0.0.0.0  retimeliquory.com
 0.0.0.0  retirement.aonunited.com
-0.0.0.0  retirement.newyorklifeannuities.com
 0.0.0.0  retirementadvisorinsights.com
 0.0.0.0  retirementliving.actsretirement.org
 0.0.0.0  retirementservices.firstallied.com
@@ -71362,6 +71362,7 @@
 0.0.0.0  rudbpghbbucqg.online
 0.0.0.0  rudder-tracking.rudderstack.com
 0.0.0.0  rudderlabs.com
+0.0.0.0  rudderstack.com
 0.0.0.0  ruddishwakon.com
 0.0.0.0  ruddsiolite.com
 0.0.0.0  ruddy-pass.com
@@ -82067,7 +82068,6 @@
 0.0.0.0  stats.readng.co
 0.0.0.0  stats.redlabelsports.com
 0.0.0.0  stats.referralhero.com
-0.0.0.0  stats.refurbished-handys.de
 0.0.0.0  stats.rehaag-immobilien.de
 0.0.0.0  stats.reisemobil.pro
 0.0.0.0  stats.remotebear.io
@@ -84890,7 +84890,6 @@
 0.0.0.0  tbmuriivgbidj.online
 0.0.0.0  tbnuacnbzsvgc.site
 0.0.0.0  tbochagnhcwvf.site
-0.0.0.0  tbpot.com
 0.0.0.0  tbpykhosbxybb.online
 0.0.0.0  tbslehgnmaets.space
 0.0.0.0  tburybrcvclih.online
@@ -87385,6 +87384,7 @@
 0.0.0.0  tr.helloartisan.info
 0.0.0.0  tr.hmut.espmp-agfr.net
 0.0.0.0  tr.holidaycottages.co.uk
+0.0.0.0  tr.iadsdk.apple.com
 0.0.0.0  tr.impayes.filiassur.com
 0.0.0.0  tr.info-btob-leaders.com
 0.0.0.0  tr.info-companeo.be
@@ -90393,6 +90393,7 @@
 0.0.0.0  tvfvxr.icu
 0.0.0.0  tvgjgmnnumqmf.online
 0.0.0.0  tvgpueilyophl.space
+0.0.0.0  tvinteractive.tv
 0.0.0.0  tviwvfjuqnauy.space
 0.0.0.0  tvj8lylgv.com
 0.0.0.0  tvkfms.nta.co.jp
@@ -92152,6 +92153,8 @@
 0.0.0.0  us-now.experian.com
 0.0.0.0  us.adserver.yahoo.com
 0.0.0.0  us.appbackupapi.micloud.xiaomi.net.iberostar.com
+0.0.0.0  us.i.posthog.com
+0.0.0.0  us.ibs.lgappstv.com
 0.0.0.0  us.l.qq.com
 0.0.0.0  us.mattamyhomes.com
 0.0.0.0  us.micardapi.micloud.xiaomi.net.iberostar.com
@@ -92680,7 +92683,6 @@
 0.0.0.0  utiq.varmatin.com
 0.0.0.0  utiq.verisure.fr
 0.0.0.0  utiq.vidaextra.com
-0.0.0.0  utiq.vitonica.com
 0.0.0.0  utiq.voici.fr
 0.0.0.0  utiq.volksfest-freising.de
 0.0.0.0  utiq.wa.de
@@ -99028,7 +99030,6 @@
 0.0.0.0  xshellcn.com
 0.0.0.0  xshop.com.tr
 0.0.0.0  xslbuoadsfsrf.space
-0.0.0.0  xslmpq.ohou.se
 0.0.0.0  xsmaiqewozddc.space
 0.0.0.0  xsmeqhlcpsiyk.space
 0.0.0.0  xsmnkwolsmvjim.com
@@ -101304,6 +101305,7 @@
 0.0.0.0  ziepafulsrjgk.website
 0.0.0.0  zieyeq.intent24.fr
 0.0.0.0  ziffdavis.com
+0.0.0.0  ziffstatic.com
 0.0.0.0  zifhzpxothccj.site
 0.0.0.0  zigpdx.ltbjeans.com
 0.0.0.0  zigzag-hurt.com
