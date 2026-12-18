@@ -6,9 +6,9 @@
 #
 # Project home page: https://github.com/neodevpro/neodevhost
 #
-# Last update: 2026-12-17
+# Last update: 2026-12-18
 #
-# Number of domains: 102453
+# Number of domains: 102444
 #
 #=====================================
 0.0.0.0  0.myikas.com
@@ -620,7 +620,6 @@
 0.0.0.0  1pel.com
 0.0.0.0  1phnr4w78.com
 0.0.0.0  1phyxws373.com
-0.0.0.0  1plusx.com
 0.0.0.0  1pop.online
 0.0.0.0  1pqfa71mc.de
 0.0.0.0  1ps6e7sort397gy9.edge46.testandtarget.omniture.com
@@ -1882,7 +1881,6 @@
 0.0.0.0  6mujth3wgx.com
 0.0.0.0  6n2443d64.com
 0.0.0.0  6n528aywi9.com
-0.0.0.0  6nwp0r33a71m.app.dev.cardahealth.com
 0.0.0.0  6o04ylee62.com
 0.0.0.0  6o2k80jf8w.com
 0.0.0.0  6o719vq4x.com
@@ -1923,6 +1921,7 @@
 0.0.0.0  6zy9yqe1ew.com
 0.0.0.0  7-7-7-partner.com
 0.0.0.0  7-companycompany.com
+0.0.0.0  7.actonservice.com
 0.0.0.0  7.iscrv.com
 0.0.0.0  700be1edfc.com
 0.0.0.0  700d5deaa5.com
@@ -4453,9 +4452,9 @@
 0.0.0.0  a43412.actonservice.com
 0.0.0.0  a43414.actonservice.com
 0.0.0.0  a43421.actonservice.com
+0.0.0.0  a43441plusx.com
 0.0.0.0  a43444.actonservice.com
 0.0.0.0  a43445.actonservice.com
-0.0.0.0  a43447.actonservice.com
 0.0.0.0  a43454.actonservice.com
 0.0.0.0  a43456.actonservice.com
 0.0.0.0  a43461.actonservice.com
@@ -16472,7 +16471,6 @@
 0.0.0.0  blogtw.net
 0.0.0.0  blondspeaker.com
 0.0.0.0  blondtongue.com
-0.0.0.0  blonte.xyz
 0.0.0.0  bloodhound.spotify.com
 0.0.0.0  bloom-88.com
 0.0.0.0  bloomreach.co
@@ -20530,7 +20528,6 @@
 0.0.0.0  clients.net.anwalt.de
 0.0.0.0  clientservices.googleapis.com
 0.0.0.0  clientsvogie.com
-0.0.0.0  cliffg.me
 0.0.0.0  cliffgown.com
 0.0.0.0  climateexhaustingconfidentiality.com
 0.0.0.0  climaththorter.com
@@ -24324,7 +24321,6 @@
 0.0.0.0  d2byenqwec055q.cloudfront.net
 0.0.0.0  d2byrpuyl3x3q4.cloudfront.net
 0.0.0.0  d2c.ne.jp
-0.0.0.0  d2c2pscv8ayc0e.cloudfront.net
 0.0.0.0  d2c4ylitp1qu24.cloudfront.net
 0.0.0.0  d2camyomzxmxme.cloudfront.net
 0.0.0.0  d2cgumzzqhgmdu.cloudfront.net
@@ -24459,7 +24455,6 @@
 0.0.0.0  d2ovgc4ipdt6us.cloudfront.net
 0.0.0.0  d2oxs0429n9gfd.cloudfront.net
 0.0.0.0  d2oy22m6xey08r.cloudfront.net
-0.0.0.0  d2p0a1tiodf9z9.cloudfront.net
 0.0.0.0  d2p3vqj5z5rdwv.cloudfront.net
 0.0.0.0  d2p6p61as37cfr.cloudfront.net
 0.0.0.0  d2pdbggfzjbhzh.cloudfront.net
@@ -24919,7 +24914,6 @@
 0.0.0.0  d8dkar87wogoy.cloudfront.net
 0.0.0.0  d8hdm94ldw8yr.cloudfront.net
 0.0.0.0  d8sllv1cwflbw.cloudfront.net
-0.0.0.0  d8xy39jrbjbcq.cloudfront.net
 0.0.0.0  d91i6bsb0ef59.cloudfront.net
 0.0.0.0  d94qwxh6czci4.cloudfront.net
 0.0.0.0  d97e3715f9.com
@@ -27801,7 +27795,6 @@
 0.0.0.0  dmvbpz.swimoutlet.com
 0.0.0.0  dmw2pzbenclyd.cloudfront.net
 0.0.0.0  dmwbspizchjlu.website
-0.0.0.0  dmxhgf4zuwdvu.cloudfront.net
 0.0.0.0  dmxleo.com
 0.0.0.0  dmxnlghzkltjk.site
 0.0.0.0  dmxqacvbskeqg.site
@@ -55300,7 +55293,6 @@
 0.0.0.0  metric.carview.co.jp
 0.0.0.0  metric.ch.nissan.co.jp
 0.0.0.0  metric.changiairport.com
-0.0.0.0  metric.cort.com
 0.0.0.0  metric.crateandbarrel.com
 0.0.0.0  metric.cshgreenwich.org
 0.0.0.0  metric.dertour.de
@@ -58570,6 +58562,7 @@
 0.0.0.0  mvmrcygtoadgz.online
 0.0.0.0  mvnhdtqphlkmy.website
 0.0.0.0  mvnpjimjcqike.site
+0.0.0.0  mvo.ch
 0.0.0.0  mvoaopmuvuors.space
 0.0.0.0  mvorkmsedtdbw.site
 0.0.0.0  mvovblzjltyec.online
@@ -70745,6 +70738,7 @@
 0.0.0.0  ribbonauthentic.com
 0.0.0.0  ribgreenhousecompose.com
 0.0.0.0  ribkdvpyszfm.com
+0.0.0.0  ric.cort.com
 0.0.0.0  ricclvychqusy.website
 0.0.0.0  ricewaterhou.xyz
 0.0.0.0  rich.kuwo.cn
@@ -72404,7 +72398,6 @@
 0.0.0.0  s81.cnzz.com
 0.0.0.0  s82.cnzz.com
 0.0.0.0  s83.cnzz.com
-0.0.0.0  s84.cnzz.com
 0.0.0.0  s85.cnzz.com
 0.0.0.0  s86.cnzz.com
 0.0.0.0  s861531437.sc.origins.en25.com
@@ -87489,7 +87482,6 @@
 0.0.0.0  tr.communication.arthur-bonnet.com
 0.0.0.0  tr.communication.b2b-actualites.com
 0.0.0.0  tr.communication.boursobank.info
-0.0.0.0  tr.communication.boursorama.info
 0.0.0.0  tr.communication.cgaaer.fr
 0.0.0.0  tr.communication.enkiapp.io
 0.0.0.0  tr.communication.harmonie-mutuelle.fr
@@ -89877,7 +89869,6 @@
 0.0.0.0  tritetongue.com
 0.0.0.0  tritezdwurxer.site
 0.0.0.0  triton.actonservice.com
-0.0.0.0  triton.companyegg.com
 0.0.0.0  triumph.actonservice.com
 0.0.0.0  triumphbull.com
 0.0.0.0  triumphcommodity.com
