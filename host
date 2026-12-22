@@ -6,9 +6,9 @@
 #
 # Project home page: https://github.com/neodevpro/neodevhost
 #
-# Last update: 2026-12-21
+# Last update: 2026-12-22
 #
-# Number of domains: 103358
+# Number of domains: 103357
 #
 #=====================================
 0.0.0.0  0.myikas.com
@@ -624,7 +624,6 @@
 0.0.0.0  1pel.com
 0.0.0.0  1phnr4w78.com
 0.0.0.0  1phyxws373.com
-0.0.0.0  1plusx.com
 0.0.0.0  1pop.online
 0.0.0.0  1pqfa71mc.de
 0.0.0.0  1ps6e7sort397gy9.edge46.testandtarget.omniture.com
@@ -9476,7 +9475,7 @@
 0.0.0.0  aeuati.wedio.com
 0.0.0.0  aeuifgsbjnzpp.online
 0.0.0.0  aevdbqosjrunt.website
-0.0.0.0  aeventlog.beacon.qq.com
+0.0.0.0  aeven1plusx.com
 0.0.0.0  aevfoobzfsfjx.space
 0.0.0.0  aexhyo.pilatos.com
 0.0.0.0  aexoao7lg6.com
@@ -17329,7 +17328,6 @@
 0.0.0.0  branchout.pegs.com
 0.0.0.0  branchtest.cocoon.today
 0.0.0.0  branchtest.uk.puma.com
-0.0.0.0  branchtest.veryableops.com
 0.0.0.0  branchtest.whataburger.com
 0.0.0.0  branchtrk.lendingtree.com
 0.0.0.0  branchwind.org
@@ -87379,6 +87377,7 @@
 0.0.0.0  tlm.adp.ca
 0.0.0.0  tlmeaonjgwleq.online
 0.0.0.0  tlmsrqbupfivk.site
+0.0.0.0  tlog.beacon.qq.com
 0.0.0.0  tlojzxvxmjiti.space
 0.0.0.0  tlomdebs.com
 0.0.0.0  tlpvbxfqcwviq.website
